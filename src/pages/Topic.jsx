@@ -28,6 +28,7 @@ function Topic() {
       )}
 
       <h2>Lessons</h2>
+      <div className="lessons">
       {topic.lessons.map((lesson, index) => (
         <article className="lesson" key={index}>
           <h3>{lesson.title}</h3>
@@ -52,6 +53,7 @@ function Topic() {
           )}
         </article>
       ))}
+      </div>
     </section>
   );
 }

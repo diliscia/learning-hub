@@ -52,7 +52,7 @@ export const topics = [
       { title: "Lesson 4: Difference of Squares and Perfect Square Trinomials", videoId: "_Yl88_JYLDw", worksheetUrl: "" },
       { title: "Lesson 5: Factoring Practice with Mixed Problems", videoId: "siQWkh3qnVQ", worksheetUrl: "" },
     ],
-  },
+  },  
   {
     id: "polynomials",
     subject: "Math",

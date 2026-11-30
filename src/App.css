@@ -136,3 +136,20 @@ a.card:hover {
 .work p {
   text-align: center;
 }
+
+.lessons {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.75rem;
+}
+
+.lesson {
+  border: 1px solid #d0d5dd;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.lesson h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+}

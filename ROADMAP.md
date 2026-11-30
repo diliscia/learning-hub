@@ -21,6 +21,8 @@
 * [ ] Support for other subjects beyond math and physics
 * [ ] Compact lesson list on each course page, with each video opening only when the learner selects it
 * [ ] Smaller video players and a clearer layout for lessons with a video and a worksheet
+* [ ] Pop up video viewer, so a lesson opens larger when the learner clicks its thumbnail
+* [ ] Thumbnails with lesson titles and video length on each lesson card
 
 ## Quality
 
